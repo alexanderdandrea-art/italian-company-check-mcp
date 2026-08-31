@@ -1,0 +1,55 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.alexanderdandrea-art/italian-company-check",
+  "title": "Italian Company Verification – Official Sources",
+  "description": "Verify Italian companies for KYB, supplier onboarding and procurement using official/public sources.",
+  "version": "0.1.2",
+  "websiteUrl": "https://italian-company-check-fdsbh7p2bq-oc.a.run.app/product",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://italian-company-check-fdsbh7p2bq-oc.a.run.app/mcp/"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "documentation": "https://italian-company-check-fdsbh7p2bq-oc.a.run.app/product",
+      "publisher": "ItalianCompanyCheck",
+      "keywords": [
+        "italy",
+        "company verification",
+        "italian company verification",
+        "italian company registry",
+        "registro imprese",
+        "infocamere",
+        "partita iva",
+        "codice fiscale",
+        "kyb",
+        "supplier onboarding",
+        "supplier verification",
+        "counterparty verification",
+        "procurement",
+        "compliance",
+        "vies",
+        "gleif",
+        "open coesione",
+        "agcm",
+        "x402"
+      ],
+      "examples": [
+        {
+          "name": "Verify an Italian supplier",
+          "description": "Verify an Italian supplier against authoritative and public Italian company sources before onboarding or procurement."
+        },
+        {
+          "name": "Check a Partita IVA or Codice Fiscale",
+          "description": "Resolve an Italian company identifier and return normalized source-aware company information."
+        },
+        {
+          "name": "Run an Italy KYB pre-check",
+          "description": "Collect factual company, registry and public-source signals for an Italian counterparty without generating a proprietary risk score."
+        }
+      ]
+    }
+  }
+}
